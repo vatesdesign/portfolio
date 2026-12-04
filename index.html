@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Custom coat of arms and heraldic identity, illustrated in an engraving style by Aleksey Ivanov. Starting at $500.">
+<title>Custom Coat of Arms | Aleksey Ivanov</title>
+<meta name="theme-color" content="#f8f8f6">
+<style>
+:root { color-scheme: light; --ink:#191a18; --muted:#555a54; --line:#d5d8d1; --paper:#f8f8f6; --accent:#303e33; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--paper); color:var(--ink); font-family:Arial,Helvetica,sans-serif; -webkit-font-smoothing:antialiased; }
+a { color:inherit; }
+a:focus-visible { outline:3px solid #718a72; outline-offset:4px; }
+.shell { width:min(100% - 40px, 1200px); margin:auto; }
+header { height:68px; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid var(--line); }
+.brand { font-family:Georgia,serif; font-size:18px; letter-spacing:-.03em; text-decoration:none; }
+.header-note { color:var(--muted); font-size:12px; letter-spacing:.12em; text-transform:uppercase; }
+.hero { min-height:calc(100svh - 68px); display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:5%; padding:38px 0 42px; }
+.hero-copy { max-width:540px; }
+.eyebrow { margin:0 0 22px; color:var(--accent); text-transform:uppercase; letter-spacing:.16em; font-size:12px; font-weight:700; }
+h1 { margin:0; font:400 clamp(50px,5.6vw,78px)/.99 Georgia,'Times New Roman',serif; letter-spacing:-.055em; text-wrap:balance; }
+.intro { max-width:440px; margin:24px 0 0; font-size:18px; line-height:1.55; color:var(--muted); }
+.cta { display:inline-flex; min-height:56px; padding:0 26px; align-items:center; justify-content:center; background:var(--accent); color:#fff; font-size:15px; font-weight:700; text-decoration:none; transition:background .2s; }
+.cta:hover { background:#18281d; }
+.action { margin-top:28px; }
+.meta { margin:16px 0 0; font-size:14px; color:var(--muted); line-height:1.5; }
+.hero-art { position:relative; margin:0; display:flex; justify-content:center; align-items:center; }
+.hero-art img { display:block; width:min(100%,510px); height:auto; mix-blend-mode:multiply; }
+.art-caption { position:absolute; bottom:0; right:0; color:#686d66; font-size:12px; letter-spacing:.08em; text-transform:uppercase; }
+.work { border-top:1px solid var(--line); padding:80px 0 88px; }
+.section-head { display:flex; align-items:baseline; justify-content:space-between; gap:24px; margin-bottom:22px; }
+h2 { font:400 clamp(32px,4vw,48px)/1.1 Georgia,serif; letter-spacing:-.04em; margin:0; }
+.section-note { font-size:14px; color:var(--muted); }
+.gallery { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+.gallery figure { margin:0; background:#fff; }
+.gallery img { display:block; width:100%; aspect-ratio:1/1; object-fit:contain; }
+.gallery figcaption { padding:15px 18px 18px; font-size:14px; color:var(--muted); }
+.final { border-top:1px solid var(--line); padding:56px 0; display:flex; justify-content:space-between; align-items:center; gap:25px; }
+.final p { color:var(--muted); line-height:1.5; margin:10px 0 0; }
+footer { border-top:1px solid var(--line); padding:22px 0 28px; font-size:13px; color:var(--muted); }
+@media (max-width:700px) {
+ .shell { width:calc(100% - 36px); }
+ header { height:56px; }
+ .brand { font-size:16px; }
+ .header-note { font-size:10px; }
+ .hero { min-height:calc(100svh - 56px); display:flex; flex-direction:column; justify-content:center; gap:0; padding:20px 0 26px; }
+ .hero-copy { width:100%; display:contents; }
+ .eyebrow { order:1; align-self:flex-start; margin:0 0 10px; font-size:10px; }
+ h1 { order:2; width:100%; font-size:clamp(39px,10.5vw,54px); line-height:1.01; }
+ .intro { order:3; width:100%; margin:12px 0 0; font-size:16px; line-height:1.38; }
+ .hero-art { order:4; flex:1 1 auto; min-height:0; width:100%; max-height:31svh; margin:4px 0; }
+ .hero-art img { width:auto; max-width:100%; height:min(29svh,260px); max-height:100%; object-fit:contain; }
+ .art-caption { display:none; }
+ .action { order:5; width:100%; margin:8px 0 0; }
+ .cta { width:100%; min-height:54px; }
+ .meta { order:6; width:100%; margin:10px 0 0; font-size:13px; }
+ .work { padding:56px 0; }
+ .section-head { display:block; }
+ .section-note { margin:8px 0 0; }
+ .gallery { gap:12px; }
+ .gallery figcaption { padding:12px; font-size:12px; line-height:1.4; }
+ .final { display:block; padding:42px 0; }
+ .final .cta { margin-top:20px; }
+}
+@media (max-height:690px) and (max-width:700px) { .hero { min-height:0; } .hero-art img { height:155px; } }
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .cta { transition:none; } }
+</style>
+</head>
+<body>
+<div class="shell">
+<header><a class="brand" href="#top">Aleksey Ivanov</a><span class="header-note">Illustration &amp; identity</span></header>
+<main id="top">
+<section class="hero" aria-labelledby="hero-title">
+ <div class="hero-copy">
+  <p class="eyebrow">Heraldic design · by Aleksey Ivanov</p>
+  <h1 id="hero-title">A coat of arms, made for your story.</h1>
+  <p class="intro">Original heraldic artwork in an engraved style, created for your brand, club or estate.</p>
+  <div class="action"><a class="cta" href="https://contra.com/s/B3qsvRWm-custom-coat-of-arms-and-heraldic-identity?r=aleksey_ivanov_x0hozzx2">Start your project on Contra</a></div>
+  <p class="meta">From $500 · One-colour artwork · 2–3 weeks</p>
+ </div>
+ <figure class="hero-art"><img src="https://media.contra.com/image/upload/fl_progressive/q_auto:best/a0lllant0dtdjfvrfwlu.webp" alt="An engraved coat of arms with a crowned helmet and two birds" width="800" height="800" fetchpriority="high"><figcaption class="art-caption">Selected heraldic work</figcaption></figure>
+</section>
+<section class="work" aria-labelledby="work-title">
+ <div class="section-head"><h2 id="work-title">Selected work</h2><p class="section-note">Heraldic compositions by Aleksey Ivanov</p></div>
+ <div class="gallery">
+  <figure><img src="https://media.contra.com/image/upload/fl_progressive/q_auto:best/a0lllant0dtdjfvrfwlu.webp" alt="Engraved heraldic crest with birds and a monogram" width="800" height="800" loading="lazy"><figcaption>Custom heraldic crest</figcaption></figure>
+  <figure><img src="https://media.contra.com/image/upload/fl_progressive/q_auto:best/ctt6qnelrvmt8uz1r7kp.webp" alt="Blackmoor Crest heraldic identity" width="1024" height="1024" loading="lazy"><figcaption>Blackmoor Crest · fictional identity concept</figcaption></figure>
+ </div>
+</section>
+<section class="final" aria-labelledby="final-title"><div><h2 id="final-title">Let’s create your crest.</h2><p>Share your ideas and explore the service details on Contra.</p></div><a class="cta" href="https://contra.com/s/B3qsvRWm-custom-coat-of-arms-and-heraldic-identity?r=aleksey_ivanov_x0hozzx2">Start your project on Contra</a></section>
+</main>
+<footer>© Aleksey Ivanov · Heraldic illustration &amp; identity</footer>
+</div>
+</body>
+</html>
